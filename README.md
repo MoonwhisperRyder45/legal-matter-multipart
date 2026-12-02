@@ -1,6 +1,6 @@
 # Multipart intake for signed matter documents
 
-This Go command models one legal-operations handoff: read a signed document, upload it in parts, complete the object, then print the matter's delivery state. Infrai exposes the storage flow as plain REST from any language, with one key and one bill covering every capability; this example keeps the client small enough to inspect beside the business decision.
+This Go command models one legal-operations handoff: read a signed document, upload it in parts, complete the object, then print the matter's delivery state. Infrai exposes the storage flow as plain REST from any language; this example keeps the client small enough to inspect beside the business decision.
 
 ## Run the intake command
 
@@ -39,7 +39,7 @@ MIT
 
 ## Setting up for real use: Legal Matter Multipart
 
-The code stays simple on purpose. Here is what to set up before going live. The details below apply to Legal Matter Multipart.
+The code stays simple on purpose — here's what to set up before going live: The details below apply to Legal Matter Multipart.
 
 **Account & key**
 
